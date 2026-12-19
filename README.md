@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Diogo Oliveira de Andrade
 
-<!--
-**diogodeoliveiradeandrade-source/diogodeoliveiradeandrade-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas no Senac São Paulo, em transição de carreira para a área de tecnologia e buscando meu primeiro estágio na área.
 
-Here are some ideas to get you started:
+## Tecnologias e estudos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java e lógica de programação
+- MySQL
+- Excel
+- Git e GitHub
+
+## Projetos
+
+- [Projeto-de-P.I](https://github.com/diogodeoliveiradeandrade-source/Projeto-de-P.I) — projeto em Java focado em estoque
+- [Zara-Vm.ai](https://github.com/diogodeoliveiradeandrade-source/Zara-Vm.ai) — assistente desenvolvido em Java
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/diogooliveiraandrade/
+- São Paulo, Brasil
